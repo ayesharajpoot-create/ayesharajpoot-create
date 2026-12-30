@@ -1,16 +1,45 @@
 ## Hi there 👋
 
-<!--
-**ayesharajpoot-create/ayesharajpoot-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!# 🌸 Hi, I'm Ayesha Rajpoot!
 
-Here are some ideas to get you started:
+### 💻 Computer Science Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Welcome to my GitHub profile! I'm passionate about programming, technology, and creative problem-solving.
+
+### 🚀 About Me
+- 🎓 Computer Science Student at UCP.
+- 💻 Currently learning C++ and programming fundamentals.
+- 🌱 Exploring software development and web technologies.
+- 🎨 Interested in creative designing and digital innovation.
+- 🎯 Focused on building practical projects and improving my skills.
+
+### 🛠️ Skills & Technologies
+- C++
+- Programming Fundamentals
+- Problem Solving
+- Canva & Creative Designing
+- HTML & CSS (Learning)
+
+### 📂 Featured Project
+**🍔 Food Corner – C++ Food Ordering System**
+
+A console-based food ordering and billing system featuring:
+- Interactive food menu
+- Customer name validation
+- Quantity management
+- Automatic bill calculation
+- Discount calculation
+- Customer receipt generation
+
+### 🤝 Collaboration
+- 👯 Open to collaborating on beginner-friendly programming projects.
+- 💬 Ask me about C++ basics and my programming projects.
+- 📚 Always interested in learning new technologies.
+
+### 🌐 Connect With Me
+- 💼 LinkedIn: https://www.linkedin.com/in/ayesha-rajpoot-689731450/
+
+---
+
+
 -->
